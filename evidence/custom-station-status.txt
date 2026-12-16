@@ -1,0 +1,16 @@
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": null,
+  "uptime": "0d 00h 01m 07s",
+  "now_playing": {
+    "time": "2026-12-10 21:00:58",
+    "title": "Blue Feather",
+    "artist": "Kevin MacLeod",
+    "album": "Experimental",
+    "filename": "/home/nandan/projects/12-campus-radio/mystation/music/b775c28f9c0e.mp3",
+    "source": "requests"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}

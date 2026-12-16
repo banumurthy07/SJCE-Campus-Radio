@@ -1,0 +1,26 @@
+SJCE CAMPUS RADIO - FINAL MUSIC LIBRARY
+
+Externally sourced tracks: 9
+Externally sourced duration: 37.74 minutes
+
+Procedurally generated tracks: 18
+Generated duration: 90.34 minutes
+
+Total non-demo tracks: 27
+Total non-demo duration: 128.08 minutes
+Required duration: 120 minutes
+Surplus duration: 8.08 minutes
+
+Demo tracks: 6
+Total music files: 33
+Jingles: 4
+Scheduled shows: 3
+
+Music playlist reload: PASS
+Liquidsoap configuration check: PASS
+
+Generated music uses local procedural synthesis
+without external audio samples.
+
+Assignment acceptance of generated music is
+subject to instructor approval.

@@ -1,0 +1,16 @@
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 00m 43s",
+  "now_playing": {
+    "time": "2026-12-11 12:28:52",
+    "title": "Agnus Dei X",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/a21bc10de14f.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}

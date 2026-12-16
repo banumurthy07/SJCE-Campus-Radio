@@ -1,0 +1,912 @@
+===== 2026-12-11T12:35:44+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 07m 24s",
+  "now_playing": {
+    "time": "2026-12-11 12:35:17",
+    "title": "Dance of the Sugar Plum Fairy",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/dbf81e75acd1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+171M	archive
+187 playlog.jsonl
+===== 2026-12-11T12:36:45+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 08m 25s",
+  "now_playing": {
+    "time": "2026-12-11 12:35:17",
+    "title": "Dance of the Sugar Plum Fairy",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/dbf81e75acd1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+171M	archive
+187 playlog.jsonl
+===== 2026-12-11T12:37:45+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 09m 26s",
+  "now_playing": {
+    "time": "2026-12-11 12:37:14",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+172M	archive
+188 playlog.jsonl
+===== 2026-12-11T12:38:47+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 10m 27s",
+  "now_playing": {
+    "time": "2026-12-11 12:37:14",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+173M	archive
+188 playlog.jsonl
+===== 2026-12-11T12:39:48+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 11m 28s",
+  "now_playing": {
+    "time": "2026-12-11 12:37:14",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+174M	archive
+188 playlog.jsonl
+===== 2026-12-11T12:40:49+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 12m 30s",
+  "now_playing": {
+    "time": "2026-12-11 12:40:20",
+    "title": "Cello Suite -1 in G - Prelude",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/148575c01f5d.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+175M	archive
+189 playlog.jsonl
+===== 2026-12-11T12:41:52+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 13m 32s",
+  "now_playing": {
+    "time": "2026-12-11 12:40:20",
+    "title": "Cello Suite -1 in G - Prelude",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/148575c01f5d.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+176M	archive
+189 playlog.jsonl
+===== 2026-12-11T12:42:54+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 14m 35s",
+  "now_playing": {
+    "time": "2026-12-11 12:42:26",
+    "title": "Canon in D Major",
+    "artist": "Kevin MacLeod",
+    "album": "",
+    "filename": "shows/campus-connect/8dfc299cf96a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+177M	archive
+190 playlog.jsonl
+===== 2026-12-11T12:43:56+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 15m 36s",
+  "now_playing": {
+    "time": "2026-12-11 12:42:26",
+    "title": "Canon in D Major",
+    "artist": "Kevin MacLeod",
+    "album": "",
+    "filename": "shows/campus-connect/8dfc299cf96a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+178M	archive
+190 playlog.jsonl
+===== 2026-12-11T12:44:57+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 16m 38s",
+  "now_playing": {
+    "time": "2026-12-11 12:42:26",
+    "title": "Canon in D Major",
+    "artist": "Kevin MacLeod",
+    "album": "",
+    "filename": "shows/campus-connect/8dfc299cf96a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+179M	archive
+190 playlog.jsonl
+===== 2026-12-11T12:46:02+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 17m 43s",
+  "now_playing": {
+    "time": "2026-12-11 12:42:26",
+    "title": "Canon in D Major",
+    "artist": "Kevin MacLeod",
+    "album": "",
+    "filename": "shows/campus-connect/8dfc299cf96a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+180M	archive
+190 playlog.jsonl
+===== 2026-12-11T12:47:06+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 18m 46s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+181M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:48:08+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 19m 48s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+182M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:49:10+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 20m 50s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+183M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:50:11+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 21m 52s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+184M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:51:13+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 22m 53s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+185M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:52:14+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 23m 55s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+186M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:53:16+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 24m 56s",
+  "now_playing": {
+    "time": "2026-12-11 12:46:48",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+187M	archive
+191 playlog.jsonl
+===== 2026-12-11T12:54:17+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 25m 58s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+188M	archive
+192 playlog.jsonl
+===== 2026-12-11T12:55:19+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 26m 59s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+188M	archive
+192 playlog.jsonl
+===== 2026-12-11T12:56:21+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 28m 01s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+189M	archive
+192 playlog.jsonl
+===== 2026-12-11T12:57:22+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 29m 03s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+190M	archive
+192 playlog.jsonl
+===== 2026-12-11T12:58:23+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 30m 03s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+191M	archive
+192 playlog.jsonl
+===== 2026-12-11T12:59:24+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 31m 05s",
+  "now_playing": {
+    "time": "2026-12-11 12:53:26",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+192M	archive
+192 playlog.jsonl
+===== 2026-12-11T13:00:26+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 32m 06s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:06",
+    "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/30a6280a208a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+193M	archive
+194 playlog.jsonl
+===== 2026-12-11T13:01:27+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 33m 08s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+194M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:02:29+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 34m 09s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+195M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:03:30+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 35m 11s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+196M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:04:31+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 36m 12s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+197M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:05:32+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 37m 13s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+198M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:06:34+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 38m 14s",
+  "now_playing": {
+    "time": "2026-12-11 13:00:47",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+199M	archive
+195 playlog.jsonl
+===== 2026-12-11T13:07:35+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 39m 16s",
+  "now_playing": {
+    "time": "2026-12-11 13:06:38",
+    "title": "Dance of the Sugar Plum Fairy",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/dbf81e75acd1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+200M	archive
+196 playlog.jsonl
+===== 2026-12-11T13:08:37+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 40m 17s",
+  "now_playing": {
+    "time": "2026-12-11 13:08:35",
+    "title": "Demo Song 1",
+    "artist": "Demo Band 2",
+    "album": "Demo Album",
+    "filename": "shows/campus-connect/demo_song_01.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+201M	archive
+197 playlog.jsonl
+===== 2026-12-11T13:09:38+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 41m 19s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+202M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:10:40+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 42m 20s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+203M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:11:41+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 43m 21s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+203M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:12:42+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 44m 23s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+204M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:13:44+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 45m 24s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+205M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:14:45+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 46m 25s",
+  "now_playing": {
+    "time": "2026-12-11 13:09:02",
+    "title": "Chromatic Fuge (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/f86c155d463a.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+206M	archive
+198 playlog.jsonl
+===== 2026-12-11T13:15:46+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 47m 27s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+207M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:16:47+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 48m 28s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+208M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:17:49+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 49m 29s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+209M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:18:51+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 50m 31s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+210M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:19:52+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 51m 33s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+211M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:20:54+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 52m 34s",
+  "now_playing": {
+    "time": "2026-12-11 13:14:52",
+    "title": "Chromatic Fantasia (Bach BWV 930)",
+    "artist": "Kevin MacLeod",
+    "album": "Famous Classics",
+    "filename": "shows/campus-connect/9af85d0f23c1.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+212M	archive
+199 playlog.jsonl
+===== 2026-12-11T13:21:55+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 53m 36s",
+  "now_playing": {
+    "time": "2026-12-11 13:21:31",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+213M	archive
+200 playlog.jsonl
+===== 2026-12-11T13:22:57+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 54m 37s",
+  "now_playing": {
+    "time": "2026-12-11 13:21:31",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+214M	archive
+200 playlog.jsonl
+===== 2026-12-11T13:23:58+05:30 =====
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Campus Connect",
+  "uptime": "0d 00h 55m 38s",
+  "now_playing": {
+    "time": "2026-12-11 13:21:31",
+    "title": "Amazing Grace 2011",
+    "artist": "Kevin MacLeod",
+    "album": "Royalty Free",
+    "filename": "shows/campus-connect/ee4b779d806b.mp3",
+    "source": "show_campus_connect"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+215M	archive
+200 playlog.jsonl

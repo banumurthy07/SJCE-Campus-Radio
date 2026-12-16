@@ -1,0 +1,25 @@
+Searching licensed music...
+Candidate collections: 100
+
+Collection: kahvi012
+Artist: Epoq
+License: http://creativecommons.org/licenses/by/1.0/
+Downloading: Green Wet Green
+
+Collection: kraimissu
+Artist: krai
+License: https://creativecommons.org/licenses/by/4.0/
+Downloading: miss u
+
+===== COLLECTION RESULTS =====
+Additional minutes: 0.0
+Combined minutes: 37.74
+New tracks: 0
+OK
+[ OK ] music: 15 audio files in /home/nandan/projects/12-campus-radio/mystation/music
+[ OK ] jingles: 4 audio files in /home/nandan/projects/12-campus-radio/mystation/jingles
+[ OK ] show 'Morning Motivation': 11 audio files in /home/nandan/projects/12-campus-radio/mystation/shows/morning-motivation
+[ OK ] show 'Campus Connect': 11 audio files in /home/nandan/projects/12-campus-radio/mystation/shows/campus-connect
+[ OK ] show 'Evening Vibes': 11 audio files in /home/nandan/projects/12-campus-radio/mystation/shows/evening-vibes
+[ OK ] liquidsoap --check radio.liq
+PARTIAL: More licensed music required.

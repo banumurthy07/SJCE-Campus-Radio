@@ -1,0 +1,16 @@
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": "Evening Vibes",
+  "uptime": "0d 00h 23m 29s",
+  "now_playing": {
+    "time": "2026-12-10 15:08:42",
+    "title": "Demo Song 1",
+    "artist": "Demo Band 2",
+    "album": "Demo Album",
+    "filename": "music/demo_song_01.mp3",
+    "source": "music"
+  },
+  "requests_queued": 1,
+  "live": "no source client connected",
+  "running": true
+}

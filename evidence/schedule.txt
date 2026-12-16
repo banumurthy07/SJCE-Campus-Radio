@@ -1,0 +1,31 @@
+{
+  "now": "music rotation",
+  "shows": [
+    {
+      "show": "Morning Raga",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "start": "07:00",
+      "end": "09:00",
+      "folder": "shows/morning-raga",
+      "id": "show_morning_raga"
+    },
+    {
+      "show": "Night Jazz",
+      "days": [
+        "Fri",
+        "Sat"
+      ],
+      "start": "22:00",
+      "end": "02:00",
+      "folder": "shows/night-jazz",
+      "id": "show_night_jazz"
+    }
+  ],
+  "overlaps": []
+}

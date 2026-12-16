@@ -1,0 +1,17 @@
+--- ../evidence/stretch/render-original.py	2026-12-11 12:19:05.423850274 +0530
++++ ../campusradio/render.py	2026-12-11 12:27:48.410043234 +0530
+@@ -109,6 +109,14 @@
+           f'user={q(live["user"])}, password={q(live["password"])}, on_connect=live_connected)')
+         w(f'live = blank.strip(id="live_strip", max_blank={f(live["max_silence"])}, live)')
+         sources.append("live")
++
++    # Automatic hourly station identification.
++    w("# ---- hourly station identification ----")
++    w('station_id = request.queue(id="hourly_id")')
++    w('thread.when(init=false, {0m}, fun () ->')
++    w('  station_id.push(request.create("station-id/hourly-id.mp3"))')
++    w(')')
++    sources.append("station_id")
+     sources.append("programme")
+     if p["emergency"]:
+         w(f'emergency = single(id="emergency", {q(p["emergency"])})')

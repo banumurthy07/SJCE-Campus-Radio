@@ -1,0 +1,16 @@
+{
+  "station": "SJCE Campus Radio",
+  "scheduled_show": null,
+  "uptime": "0d 00h 22m 06s",
+  "now_playing": {
+    "time": "2026-12-10 15:05:45",
+    "title": "Demo Song 3",
+    "artist": "Demo Band 1",
+    "album": "Demo Album",
+    "filename": "music/demo_song_03.mp3",
+    "source": "music"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}

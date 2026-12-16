@@ -1,0 +1,37 @@
+12:23:41 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:43 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:45 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:47 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:49 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:51 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:53 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:55 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:23:58 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:00 {"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:02 {"time":"2026-12-11 12:24:00","title":"SJCE Hourly Station ID","artist":"SJCE Campus Radio","album":"","filename":"station-id/hourly-id.mp3","source":"hourly_id"}
+12:24:04 {"time":"2026-12-11 12:24:00","title":"SJCE Hourly Station ID","artist":"SJCE Campus Radio","album":"","filename":"station-id/hourly-id.mp3","source":"hourly_id"}
+12:24:06 {"time":"2026-12-11 12:24:00","title":"SJCE Hourly Station ID","artist":"SJCE Campus Radio","album":"","filename":"station-id/hourly-id.mp3","source":"hourly_id"}
+12:24:08 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:11 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:13 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:15 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:17 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:19 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:21 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:23 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:26 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:28 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:30 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:32 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:34 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:36 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:38 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:41 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:43 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:45 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:47 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:49 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:51 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:54 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:56 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+12:24:58 {"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}

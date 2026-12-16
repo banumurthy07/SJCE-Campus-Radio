@@ -1,0 +1,74 @@
+# SJCE Campus Radio station configuration
+
+[station]
+name = "SJCE Campus Radio"
+description = "Your Campus. Your Voice. Your Vibe."
+genre = "College Radio"
+url = "http://localhost:8000"
+
+[paths]
+music = "music"
+jingles = "jingles"
+archive = "archive"
+hls = "hls"
+emergency = ""
+
+[rotation]
+jingle_every = 3
+crossfade = true
+crossfade_duration = 3.0
+normalize = true
+skip_blank_after = 10.0
+
+[live]
+enabled = true
+port = 8005
+mount = "live"
+user = "source"
+password = "change-me-dj"
+max_silence = 15.0
+
+[telnet]
+port = 1234
+bind = "127.0.0.1"
+
+[icecast]
+enabled = true
+host = "localhost"
+port = 8000
+source_password = "change-me-source"
+admin_password = "change-me-admin"
+mp3_bitrate = 128
+opus = true
+opus_bitrate = 96
+
+[hls]
+enabled = true
+segment_duration = 4
+segments = 6
+bitrate = 128
+
+[archive]
+enabled = true
+bitrate = 128
+
+[[show]]
+name = "Morning Motivation"
+folder = "shows/morning-motivation"
+days = ["weekdays"]
+start = "07:00"
+end = "09:00"
+
+[[show]]
+name = "Campus Connect"
+folder = "shows/campus-connect"
+days = ["weekdays"]
+start = "12:00"
+end = "14:00"
+
+[[show]]
+name = "Evening Vibes"
+folder = "shows/evening-vibes"
+days = ["daily"]
+start = "18:00"
+end = "21:00"

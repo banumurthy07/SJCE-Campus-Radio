@@ -1,0 +1,5 @@
+Protocol,Segment_Duration_sec,Latency_sec
+Icecast,NA,17
+HLS,2,20
+HLS,4,24
+HLS,6,35

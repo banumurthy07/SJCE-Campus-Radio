@@ -1,0 +1,50 @@
+{
+  "now": "Campus Connect",
+  "shows": [
+    {
+      "show": "Morning Motivation",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "start": "07:00",
+      "end": "09:00",
+      "folder": "shows/morning-motivation",
+      "id": "show_morning_motivation"
+    },
+    {
+      "show": "Campus Connect",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri"
+      ],
+      "start": "12:00",
+      "end": "14:00",
+      "folder": "shows/campus-connect",
+      "id": "show_campus_connect"
+    },
+    {
+      "show": "Evening Vibes",
+      "days": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "start": "18:00",
+      "end": "21:00",
+      "folder": "shows/evening-vibes",
+      "id": "show_evening_vibes"
+    }
+  ],
+  "overlaps": []
+}

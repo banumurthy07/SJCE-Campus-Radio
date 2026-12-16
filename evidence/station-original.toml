@@ -1,0 +1,68 @@
+# Campus radio station definition. Run `campusradio render` after editing.
+[station]
+name = "Campus Radio"
+description = "The voice of the campus"
+genre = "College"
+url = "http://localhost:8000"
+
+[paths]
+music = "music"          # default rotation (mp3/ogg/flac/wav), rescanned on change
+jingles = "jingles"      # station IDs / jingles
+archive = "archive"      # hourly recordings of everything that went on air
+hls = "hls"              # HLS output for the web player
+emergency = ""           # file played if everything else fails ("" = silence)
+
+[rotation]
+jingle_every = 3         # one jingle after every 3 songs (0 = never)
+crossfade = true
+crossfade_duration = 3.0
+normalize = true         # dynamic loudness normalisation
+skip_blank_after = 10.0  # skip a track after 10 s of silence inside it (dead-air protection)
+
+[live]                   # DJs connect here with BUTT, Mixxx or ffmpeg (Icecast source protocol)
+enabled = true
+port = 8005
+mount = "live"
+user = "source"
+password = "change-me-dj"
+max_silence = 15.0       # a connected but silent DJ is dropped after this many seconds
+
+[telnet]                 # control interface used by `campusradio status/request/skip`
+port = 1234
+bind = "127.0.0.1"
+
+[icecast]                # listeners: http://HOST:8000/radio.mp3 and /radio.opus
+enabled = true
+host = "localhost"
+port = 8000
+source_password = "change-me-source"
+admin_password = "change-me-admin"
+mp3_bitrate = 128
+opus = true
+opus_bitrate = 96
+
+[hls]                    # web player: hls/live.m3u8 (serve the folder over HTTP)
+enabled = true
+segment_duration = 4.0
+segments = 6
+bitrate = 128
+
+[archive]
+enabled = true
+bitrate = 128
+
+# Scheduled shows replace the music rotation in their time slot.
+# days: mon..sun, daily, weekdays, weekend. Times are local, 24 h. Earlier entries win overlaps.
+[[show]]
+name = "Morning Raga"
+folder = "shows/morning-raga"
+days = ["weekdays"]
+start = "07:00"
+end = "09:00"
+
+[[show]]
+name = "Night Jazz"
+folder = "shows/night-jazz"
+days = ["fri", "sat"]
+start = "22:00"
+end = "02:00"

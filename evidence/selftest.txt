@@ -1,0 +1,41 @@
+.venv/bin/python -m pip install -q --upgrade pip
+.venv/bin/python -m pip install -q -e ".[test]"
+  /tmp/pip-build-env-_5tf1iyg/overlay/lib/python3.12/site-packages/setuptools/command/editable_wheel.py:354: BuildBackendWarning: Editable installation.
+  !!
+  
+          ********************************************************************************
+          Please be careful with folders in your working directory with the same
+          name as your package as they may take precedence during imports.
+          ********************************************************************************
+  
+  !!
+    with strategy, WheelFile(wheel_path, "w") as wheel_obj:
+activate with: source .venv/bin/activate
+PATH=/home/nandan/projects/12-campus-radio/.venv/bin:$PATH scripts/selftest.sh
+[ OK ] liquidsoap: Liquidsoap 2.2.4-1+dev
+[ OK ] ffmpeg: ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+[ OK ] icecast: /usr/bin/icecast2
+[WARN] docker: not found
+[ OK ] music: 6 audio files in /tmp/tmp.YktOMfBUtK/st/music
+[ OK ] jingles: 1 audio files in /tmp/tmp.YktOMfBUtK/st/jingles
+[ OK ] show 'Morning Raga': 2 audio files in /tmp/tmp.YktOMfBUtK/st/shows/morning-raga
+[ OK ] show 'Night Jazz': 2 audio files in /tmp/tmp.YktOMfBUtK/st/shows/night-jazz
+[ OK ] liquidsoap --check radio.liq
+{
+  "station": "Campus Radio",
+  "scheduled_show": null,
+  "uptime": "0d 00h 00m 06s",
+  "now_playing": {
+    "time": "2026-12-10 14:40:25",
+    "title": "Demo Song 2",
+    "artist": "Demo Band 3",
+    "album": "Demo Album",
+    "filename": "music/demo_song_02.mp3",
+    "source": "music"
+  },
+  "requests_queued": 0,
+  "live": "no source client connected",
+  "running": true
+}
+{"request_id": "6", "uri": "/tmp/tmp.YktOMfBUtK/st/music/demo_song_04.mp3", "queue": ["6"]}
+PASS: 6 play-log entries, sources ['jingles', 'live', 'music', 'requests'], HLS + archive written

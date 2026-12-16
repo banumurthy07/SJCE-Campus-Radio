@@ -1,0 +1,11 @@
+{"time":"2026-12-11 12:04:33","title":"Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049","artist":"Kevin MacLeod","album":"Famous Classics","filename":"shows/campus-connect/30a6280a208a.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:09:26","title":"Agnus Dei X","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/a21bc10de14f.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:11:35","title":"Agnus Dei X","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/a21bc10de14f.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:12:42","title":"Demo Song 1","artist":"Demo Band 2","album":"Demo Album","filename":"shows/campus-connect/demo_song_01.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:13:53","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:16:59","title":"Chromatic Fuge (Bach BWV 930)","artist":"Kevin MacLeod","album":"Famous Classics","filename":"shows/campus-connect/f86c155d463a.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:22:49","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:24:06","title":"Amazing Grace 2011","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/ee4b779d806b.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:26:02","title":"Chromatic Fuge (Bach BWV 930)","artist":"Kevin MacLeod","album":"Famous Classics","filename":"shows/campus-connect/f86c155d463a.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:28:25","title":"Demo Song 1","artist":"Demo Band 2","album":"Demo Album","filename":"shows/campus-connect/demo_song_01.mp3","source":"show_campus_connect"}
+{"time":"2026-12-11 12:28:52","title":"Agnus Dei X","artist":"Kevin MacLeod","album":"Royalty Free","filename":"shows/campus-connect/a21bc10de14f.mp3","source":"show_campus_connect"}

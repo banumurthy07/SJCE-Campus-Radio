@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Campus Radio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:3rem auto;padding:0 1rem}
+#np{font-size:1.2rem;margin:1rem 0} small{color:#666}</style></head><body>
+<h1>Campus Radio</h1><p>The voice of the campus</p>
+<audio id="a" controls preload="none" style="width:100%"></audio>
+<p><label><input type="radio" name="src" value="hls" checked> HLS (hls/live.m3u8)</label>
+<label><input type="radio" name="src" value="ice"> Icecast MP3</label></p>
+<div id="np">…</div><small>Now-playing refreshes every 5 s from nowplaying.json</small>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+<script>
+const a=document.getElementById('a'); let hls;
+const ICE='http://'+location.hostname+':8000/radio.mp3';
+function load(kind){ if(hls){hls.destroy();hls=null}
+  if(kind==='ice'){a.src=ICE;return}
+  if(a.canPlayType('application/vnd.apple.mpegurl')){a.src='hls/live.m3u8'}
+  else if(window.Hls&&Hls.isSupported()){hls=new Hls({liveSyncDurationCount:3});hls.loadSource('hls/live.m3u8');hls.attachMedia(a)} }
+document.querySelectorAll('input[name=src]').forEach(r=>r.onchange=()=>load(r.value)); load('hls');
+async function np(){try{const m=await (await fetch('nowplaying.json?'+Date.now())).json();
+  document.getElementById('np').textContent=(m.artist?m.artist+' — ':'')+(m.title||m.filename||'live')}catch(e){}}
+np(); setInterval(np,5000);
+</script></body></html>

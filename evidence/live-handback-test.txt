@@ -1,0 +1,15 @@
+{"time":"2026-12-10 15:04:50","title":"Demo Song 5","artist":"Demo Band 3","album":"Demo Album","filename":"music/demo_song_05.mp3","source":"music"}
+{"time":"2026-12-10 15:05:18","title":"Demo Song 1","artist":"Demo Band 2","album":"Demo Album","filename":"music/demo_song_01.mp3","source":"music"}
+{"time":"2026-12-10 15:05:45","title":"Demo Song 3","artist":"Demo Band 1","album":"Demo Album","filename":"music/demo_song_03.mp3","source":"music"}
+{"time":"2026-12-10 15:06:24","title":"Demo Song 4","artist":"Demo Band 2","album":"Demo Album","filename":"music/demo_song_04.mp3","source":"music"}
+{"time":"2026-12-10 15:06:51","title":"Demo Song 6","artist":"Demo Band 1","album":"Demo Album","filename":"music/demo_song_06.mp3","source":"music"}
+{"time":"2026-12-10 15:07:18","title":"Demo Song 2","artist":"Demo Band 3","album":"Demo Album","filename":"music/demo_song_02.mp3","source":"music"}
+{"time":"2026-12-10 15:07:46","title":"Station ID","artist":"Campus Radio","album":"Jingles","filename":"jingles/station_id.mp3","source":"jingles"}
+{"time":"2026-12-10 15:07:48","title":"Demo Song 3","artist":"Demo Band 1","album":"Demo Album","filename":"music/demo_song_03.mp3","source":"music"}
+{"time":"2026-12-10 15:08:15","title":"Demo Song 5","artist":"Demo Band 3","album":"Demo Album","filename":"music/demo_song_05.mp3","source":"music"}
+{"time":"2026-12-10 15:08:42","title":"Demo Song 1","artist":"Demo Band 2","album":"Demo Album","filename":"music/demo_song_01.mp3","source":"music"}
+{"time":"2026-12-10 21:00:38","title":"SJCE Station ID 3","artist":"SJCE Campus Radio","album":"","filename":"jingles/sjce_id_3.mp3","source":"jingles"}
+{"time":"2026-12-10 21:00:40","title":"Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049","artist":"Kevin MacLeod","album":"Famous Classics","filename":"music/30a6280a208a.mp3","source":"music"}
+{"time":"2026-12-10 21:00:58","title":"Blue Feather","artist":"Kevin MacLeod","album":"Experimental","filename":"/home/nandan/projects/12-campus-radio/mystation/music/b775c28f9c0e.mp3","source":"requests"}
+{"time":"2026-12-10 21:02:13","title":"LIVE","artist":"Live DJ","source":"live"}
+{"time":"2026-12-10 21:02:54","title":"Blue Feather","artist":"Kevin MacLeod","album":"Experimental","filename":"/home/nandan/projects/12-campus-radio/mystation/music/b775c28f9c0e.mp3","source":"requests"}
